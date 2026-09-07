@@ -194,6 +194,21 @@
     display: flex;
     height: 100%;
     align-items: center;
+    gap: 8px;
+
+    &__icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+
+      .koi-logo {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+    }
   }
 
   .header__name {

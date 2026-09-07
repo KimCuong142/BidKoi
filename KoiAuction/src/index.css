@@ -1,8 +1,9 @@
 body {
-  background: url("https://firebasestorage.googleapis.com/v0/b/bidkoi-16827.appspot.com/o/main-background.png?alt=media&token=a4c0bd1f-f36f-49e8-8390-dd447662cc4d");
-
+  background: url("/BidKoi_background.png");
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
   background-blend-mode: overlay;
   background-color: rgba(254, 254, 254, 0.4);
 }

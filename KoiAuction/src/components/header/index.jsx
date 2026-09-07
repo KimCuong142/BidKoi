@@ -10,6 +10,7 @@ import {
   WalletOutlined,
 } from "@ant-design/icons";
 import { AuthContext } from "../AuthContext";
+import KoiLogo from "../logo/koi_logo";
 
 function Header() {
   const location = useLocation();
@@ -101,12 +102,9 @@ function Header() {
     <header className="header">
       {/* {`header ${isScroll ? "scroll" : ""}`} */}
       <div className="header-logo">
-        <img
-          src="https://firebasestorage.googleapis.com/v0/b/bidkoi-16827.appspot.com/o/spin-image%2Fauction_koi_logo.png?alt=media&token=61002108-7cad-4523-9ff3-b97a7e992c90"
-          alt=""
-          width={40}
-          height={40}
-        />
+        <div className="header-logo__icon">
+          <KoiLogo />
+        </div>
         <h1 className="header__name">BIDKOI</h1>
       </div>
       <nav className={`header__nav ${menuOpen ? "open" : ""}`}>
